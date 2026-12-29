@@ -1,11 +1,13 @@
-# Pandas Data Cleaning Project
+# Pandas Data Cleaning
+
+# Note: Missing payment methods are retained because their original values cannot be determined from the available data.
+
+# Approach - Understand the data -> Inspect the data -> Identify problems -> decide what to do -> modify -> validate.
 
 import pandas as pd
 
 # 1. Load the dataset
 data = pd.read_csv('orders_messy.csv')
-
-# Understand the data -> Inspect the data -> Identify problems -> decide what to do -> modify -> validate.
 
 # 2. Remove exact duplicate records
 data_sorted = data.drop_duplicates().reset_index(drop=True)
